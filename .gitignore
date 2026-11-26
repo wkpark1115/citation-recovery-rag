@@ -9,3 +9,5 @@ stripped_paper.txt
 __pycache__/
 *.docx
 slots.json
+*.odt
+.~lock.*
