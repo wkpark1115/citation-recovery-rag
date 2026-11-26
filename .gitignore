@@ -1,0 +1,11 @@
+openalex_key.txt
+*.key
+library*.jsonl
+library_emb*
+main.tex
+stripped_paper.txt
+*.ipynb
+.ipynb_checkpoints/
+__pycache__/
+*.docx
+slots.json
