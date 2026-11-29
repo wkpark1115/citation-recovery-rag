@@ -10,6 +10,8 @@ The published article is open access under the [Creative Commons Attribution 4.0
 
 A full write-up is in [`report/`](report/); the run-by-run log is [`llm_phys_cit_log.md`](llm_phys_cit_log.md).
 
+**Companion study:** [llm-legal-eval](https://github.com/wkpark1115/llm-legal-eval) puts the same 9B model to an expert question in law: a procedural due process question across three court opinions, compared with Claude Opus. There the remaining gap was planning which passages to compare; here it is locating the claim a citation supports.
+
 ## Main result
 
 A reference can be correct without being the one the authors chose: several papers often support the same statement. So besides the strict measure (did the model find the original reference?), each of the model's top 3 picks was labeled *acceptable* or *not acceptable* as the citation at that position, by me as a co-author of the paper.
